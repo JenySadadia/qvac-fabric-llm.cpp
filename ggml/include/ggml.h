@@ -259,7 +259,7 @@ extern "C" {
         GGML_TYPE_NVFP4   = 40, // NVFP4 (4 blocks, E4M3 scale)
         GGML_TYPE_Q1_0    = 41,
         GGML_TYPE_Q2_0    = 42,
-        GGML_TYPE_F8_E4M3 = 43,       
+        GGML_TYPE_F8_E4M3 = 43,
         GGML_TYPE_TBQ3_0    = 44, // TurboQuant 3-bit + QJL Stage 2, block=128 (4.25 bpw)
         GGML_TYPE_TBQ4_0    = 45, // TurboQuant 4-bit + QJL Stage 2, block=128 (5.25 bpw)
         GGML_TYPE_TBQ3_0_64 = 46, // TurboQuant 3-bit + QJL Stage 2, block=64  (4.5 bpw)
